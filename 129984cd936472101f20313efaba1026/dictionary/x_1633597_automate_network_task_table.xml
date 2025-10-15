@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c6992cc9932872101f20313efaba1015" label="Network Task Table" max_length="40" name="x_1633597_automate_network_task_table" type="collection">
+        <element label="Database Number" max_length="32" name="database_number" reference="x_1633597_automate_network_database_table" type="reference"/>
+        <element label=" Request For" max_length="32" name="request_for" reference="sys_user" type="reference"/>
+        <element label="Work Notes" max_length="40" name="work_notes" type="journal"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Request Number" max_length="40" name="number" type="string"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element choice="1" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Requested" value="requested"/>
+                <element inactive_on_update="false" label="Approved" value="approved"/>
+                <element inactive_on_update="false" label="In progress" value="in progress"/>
+            </choice>
+        </element>
+        <element choice="1" label="Work Status" max_length="40" name="work_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="New" value="new"/>
+                <element inactive_on_update="false" label="Completed" value="completed"/>
+                <element inactive_on_update="false" label="In progress" value="in progress"/>
+            </choice>
+        </element>
+        <element default="javascript:getNextObjNumberPadded();" dynamic_default_value="fdcb83a85f220100a9ad2572f2b4773c" label="Task Number" max_length="40" name="task_number" type="string" use_dynamic_default="true"/>
+        <element attributes="encode_utf8=false" label="Request number" max_length="32" name="u_reference_1" type="string"/>
+        <index name="index">
+            <element name="database_number"/>
+        </index>
+        <index name="index2">
+            <element name="request_for"/>
+        </index>
+        <index name="index3">
+            <element name="u_reference_1"/>
+        </index>
+    </element>
+</database>

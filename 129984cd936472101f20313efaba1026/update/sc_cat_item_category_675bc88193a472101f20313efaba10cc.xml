@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Network Request">e21a804193a472101f20313efaba10fc</sc_cat_item>
+        <sc_category display_value="Network Standard Changes">abbcbbbf47700200e90d87e8dee49041</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 16:56:07</sys_created_on>
+        <sys_id>675bc88193a472101f20313efaba10cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Network Standard Changes.Network Request</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+        <sys_update_name>sc_cat_item_category_675bc88193a472101f20313efaba10cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 16:56:07</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

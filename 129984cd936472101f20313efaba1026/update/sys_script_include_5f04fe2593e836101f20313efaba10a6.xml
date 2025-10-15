@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1633597_automate.Get User Data</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>Get User Data</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var GetUserDetails = Class.create();
+GetUserDetails.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+    
+    getDetails: function() {
+        var userId = this.getParameter('sysparm_user_id');
+        var user = new GlideRecord('sys_user');
+        if (user.get(userId)) {
+            var result = {};
+            result.email = user.getValue('email');
+            result.name = user.getDisplayValue('name');
+            result.phone = user.getValue('phone');
+            return JSON.stringify(result);
+        }
+        return '';
+    }
+
+});
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-12 18:31:50</sys_created_on>
+        <sys_id>5f04fe2593e836101f20313efaba10a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Get User Data</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+        <sys_update_name>sys_script_include_5f04fe2593e836101f20313efaba10a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-12 18:31:50</sys_updated_on>
+    </sys_script_include>
+</record_update>

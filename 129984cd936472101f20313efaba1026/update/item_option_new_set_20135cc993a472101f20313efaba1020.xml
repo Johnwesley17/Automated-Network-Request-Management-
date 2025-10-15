@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>false</display_title>
+        <internal_name>requester_information</internal_name>
+        <layout>2down</layout>
+        <name/>
+        <order>100</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 17:31:10</sys_created_on>
+        <sys_id>20135cc993a472101f20313efaba1020</sys_id>
+        <sys_mod_count>32</sys_mod_count>
+        <sys_name>Requester information</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+        <sys_update_name>item_option_new_set_20135cc993a472101f20313efaba1020</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-10-12 18:45:43</sys_updated_on>
+        <title>Requester information</title>
+        <type>one_to_one</type>
+        <version>32</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>

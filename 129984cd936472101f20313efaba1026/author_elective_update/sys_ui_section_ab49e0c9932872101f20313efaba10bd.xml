@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New Section" section_id="ab49e0c9932872101f20313efaba10bd" sys_domain="global" table="x_1633597_automate_network_database_table" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>customer_address</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 19:06:56</sys_created_on>
+            <sys_id>7f49e0c9932872101f20313efaba10f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New Section" display_value="New Section" name="x_1633597_automate_network_database_table" sys_domain="global" view="Default view">ab49e0c9932872101f20313efaba10bd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 19:06:56</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New Section</caption>
+            <header>false</header>
+            <name>x_1633597_automate_network_database_table</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 19:06:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ab49e0c9932872101f20313efaba10bd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1633597_automate_network_database_table</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+            <sys_update_name>sys_ui_section_ab49e0c9932872101f20313efaba10bd</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 19:06:55</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</application>
+        <file_path/>
+        <instance_id>c80f9e1deb95a65cc040fddacad0cdd0</instance_id>
+        <instance_name>dev341265</instance_name>
+        <name>sys_ui_section_ab49e0c9932872101f20313efaba10bd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New Section" section_id="ab49e0c9932872101f20313efaba10bd" sys_domain="global" table="x_1633597_automate_network_database_table" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>customer_address</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-10 19:06:56</sys_created_on><sys_id>7f49e0c9932872101f20313efaba10f3</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New Section" display_value="New Section" name="x_1633597_automate_network_database_table" sys_domain="global" view="Default view">ab49e0c9932872101f20313efaba10bd</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-10 19:06:56</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New Section</caption><header>false</header><name>x_1633597_automate_network_database_table</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-10 19:06:55</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ab49e0c9932872101f20313efaba10bd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1633597_automate_network_database_table</sys_name><sys_overrides/><sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package><sys_policy/><sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope><sys_update_name>sys_ui_section_ab49e0c9932872101f20313efaba10bd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-10 19:06:55</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>273476214</payload_hash>
+        <record_name>Network Database Table</record_name>
+        <reverted_from/>
+        <source>6e9984cd936472101f20313efaba102a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 19:06:56</sys_created_on>
+        <sys_id>fb49e0c9932872101f20313efaba10f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199cf84e1ea0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 19:06:56</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>7349e0c92b2872105d0f0c1fe59967f5</update_guid>
+        <update_guid_history>7349e0c92b2872105d0f0c1fe59967f5:273476214</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-11 17:28:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>14dee6bde4f04b129a1b4a2d50e95c11</sys_id>
+        <sys_metadata>ab49e0c9932872101f20313efaba10bd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Section</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+        <sys_parent display_value="Network Database Table">7651ec01932872101f20313efaba10c7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+        <sys_scope_delete display_value="">2cdc60c285224d5089cc9ba46d0c0a24</sys_scope_delete>
+        <sys_update_name>sys_ui_section_ab49e0c9932872101f20313efaba10bd</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_ab49e0c9932872101f20313efaba10bd">fb49e0c9932872101f20313efaba10f5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-11 17:28:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

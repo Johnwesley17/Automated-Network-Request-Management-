@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1633597_automate.GetUserDetails</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>GetUserDetails</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var GetUserDetails = Class.create();
+GetUserDetails.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+
+    getUserInfo: function() {
+        var userId = this.getParameter('sysparm_user');
+        var user = new GlideRecord('sys_user');
+        if (user.get(userId)) {
+            var result = {
+                email_id: user.email || '', // ServiceNow standard field
+                user_name: user.name || '',
+                phone_number: user.phone || ''
+            };
+            return JSON.stringify(result);
+        }
+        return JSON.stringify({});
+    },
+
+    isPublic: function() {
+        return true;
+    }
+
+});
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 18:16:50</sys_created_on>
+        <sys_id>335d94c993e472101f20313efaba109c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>GetUserDetails</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+        <sys_update_name>sys_script_include_335d94c993e472101f20313efaba109c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-11 16:45:13</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</application>
+        <file_path/>
+        <instance_id>c80f9e1deb95a65cc040fddacad0cdd0</instance_id>
+        <instance_name>dev341265</instance_name>
+        <name>sys_script_include_335d94c993e472101f20313efaba109c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_1633597_automate.GetUserDetails&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;GetUserDetails&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var GetUserDetails = Class.create();
+GetUserDetails.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+
+    getUserInfo: function() {
+        var userId = this.getParameter('sysparm_user');
+        var user = new GlideRecord('sys_user');
+        if (user.get(userId)) {
+            var result = {
+                email_id: user.email || '', // ServiceNow standard field
+                user_name: user.name || '',
+                phone_number: user.phone || ''
+            };
+            return JSON.stringify(result);
+        }
+        return JSON.stringify({});
+    },
+
+    isPublic: function() {
+        return true;
+    }
+
+});
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-10 18:16:50&lt;/sys_created_on&gt;&lt;sys_id&gt;335d94c993e472101f20313efaba109c&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;GetUserDetails&lt;/sys_name&gt;&lt;sys_package display_value="Automated Network Request Management" source="x_1633597_automate"&gt;129984cd936472101f20313efaba1026&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Automated Network Request Management"&gt;129984cd936472101f20313efaba1026&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_335d94c993e472101f20313efaba109c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-11 16:45:13&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-362445029</payload_hash>
+        <record_name>GetUserDetails</record_name>
+        <reverted_from/>
+        <source>6e9984cd936472101f20313efaba102a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-11 16:45:13</sys_created_on>
+        <sys_id>ad7215d993ecb2101f20313efaba10af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199d4297f0f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-11 16:45:13</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>257215d958ecb21061aebb6d5fef46af</update_guid>
+        <update_guid_history>257215d958ecb21061aebb6d5fef46af:-362445029,b983f849da6872104854928e3a0d8419:137746369,59027845bd687210e5cd147de519d903:-184967012,4d807cc1946872103c5ea3d417801947:-1396080983,8ecf148d2be472100b8592df7997a12d:-277310451,46ddd4c96fe472103623fd4d0ee6db1f:1270386044</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-12 17:55:28</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>037b05adc490442a80b1ba75ad2f4c41</sys_id>
+        <sys_metadata>335d94c993e472101f20313efaba109c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GetUserDetails</sys_name>
+        <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+        <sys_scope_delete display_value="">2cdc60c285224d5089cc9ba46d0c0a24</sys_scope_delete>
+        <sys_update_name>sys_script_include_335d94c993e472101f20313efaba109c</sys_update_name>
+        <sys_update_version display_value="sys_script_include_335d94c993e472101f20313efaba109c">ad7215d993ecb2101f20313efaba10af</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-12 17:55:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

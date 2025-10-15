@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_journal_1" label="Special Instructions" language="en" table="x_1633597_automate_network_database_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_journal_1</element>
+            <help/>
+            <hint/>
+            <label>Special Instructions</label>
+            <language>en</language>
+            <name>x_1633597_automate_network_database_table</name>
+            <plural>Special Instructions</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-12 16:08:49</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Special Instructions</sys_name>
+            <sys_package display_value="Automated Network Request Management" source="x_1633597_automate">129984cd936472101f20313efaba1026</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Automated Network Request Management">129984cd936472101f20313efaba1026</sys_scope>
+            <sys_update_name>sys_documentation_x_1633597_automate_network_database_table_u_journal_1_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-12 16:08:49</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

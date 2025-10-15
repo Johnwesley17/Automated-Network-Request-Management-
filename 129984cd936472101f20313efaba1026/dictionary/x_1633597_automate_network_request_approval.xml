@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3ea8a5599360f2101f20313efaba1054" label="Network Request Approval" max_length="40" name="x_1633597_automate_network_request_approval" type="collection">
+        <element label="Requested For" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element label="Comments" max_length="40" name="comments" type="journal"/>
+        <element choice="1" label="Approval State" max_length="40" name="approval_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="100" value="pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="200" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="300" value="rejected"/>
+            </choice>
+        </element>
+        <element label="Request" max_length="32" name="request" reference="x_1633597_automate_network_database_table" type="reference"/>
+        <index name="index">
+            <element name="request"/>
+        </index>
+        <index name="index2">
+            <element name="requested_for"/>
+        </index>
+    </element>
+</database>
